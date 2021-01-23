@@ -46,3 +46,5 @@ license = { id = "com.github.hierynomus.license", version = "0.16.1" }
 gradle-extensions = { id = "com.github.vlsi.gradle-extensions", version = "3.0.2" }
 nebula-release = { id = "nebula.release", version = "21.0.0" }
 # hobby-session-1
+
+# hobby-session-6
